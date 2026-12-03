@@ -49,8 +49,6 @@ SLOW3G = {
 # 首屏可见时间关注阈值（秒）——超过即在该页记录上标记重点复核
 FIRST_SCREEN_THRESHOLD_S = 5.0
 
-BASE_URL = "http://127.0.0.1:8322"
-
 PAGES = [
     ("index.html", "首页"),
     ("about.html", "关于"),

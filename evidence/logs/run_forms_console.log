@@ -32,4 +32,4 @@
 [PASS] mobile_ios_safari booking: REC-07a7-4ac7-bcc0-mx78b0h0
 [PASS] mobile_android_chrome apply: REC-c3df-4520-9293-mx78b3se
 [PASS] mobile_android_chrome booking: REC-e56f-4a7d-bda6-mx78b6g4
-runs=8 pass=8 -> D:\WorkBuddyProjects\clawhunt\deliverables\3226_site_uat\evidence\forms\form_submissions.json
+runs=8 pass=8 -> .\evidence\forms\form_submissions.json

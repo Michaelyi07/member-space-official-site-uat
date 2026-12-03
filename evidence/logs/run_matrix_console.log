@@ -105,4 +105,4 @@
 [PASS] mobile_android_chrome::stats.html
 [PASS] mobile_android_chrome::booking.html
 [PASS] mobile_android_chrome::apply.html
-cells=28 pass=26 issue=2 -> D:\WorkBuddyProjects\clawhunt\deliverables\3226_site_uat\evidence\matrix\matrix_raw.json
+cells=28 pass=26 issue=2 -> .\evidence\matrix\matrix_raw.json

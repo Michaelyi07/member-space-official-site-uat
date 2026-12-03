@@ -17,7 +17,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from devices import BASE_URL, FIRST_SCREEN_THRESHOLD_S, PAGES, SLOW3G, launch
+from devices import FIRST_SCREEN_THRESHOLD_S, PAGES, SLOW3G, launch
 from serve import serve_site
 
 from playwright.async_api import async_playwright

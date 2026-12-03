@@ -210,4 +210,4 @@
 [webkit] 参观预约 run2: 1.07s (LCP)
 [webkit] 入会申请 run1: 1.12s (LCP)
 [webkit] 入会申请 run2: 1.06s (LCP)
-rows=14 flagged_over_threshold=无 -> D:\WorkBuddyProjects\clawhunt\deliverables\3226_site_uat\evidence\slow3g\slow3g_raw.json
+rows=14 flagged_over_threshold=无 -> .\evidence\slow3g\slow3g_raw.json
