@@ -8,7 +8,7 @@
 | AC 原文 | 对应交付物 | 验证方法 |
 |---|---|---|
 | 1. 矩阵覆盖 7 个页面 × 4 类设备 | `matrix/check_matrix.csv` / `check_matrix.xlsx` / `check_matrix_detail.csv`；逐格截图 `evidence/matrix/*.jpg` | pytest `tests/test_artifacts.py::test_matrix_28_cells`；28 格逐格结果 + 明细 |
-| 2. 慢网条件下记录每个页面的首屏可见时间 | `slow3g/slow3g_timing_log.csv` + `evidence/slow3g/slow3g_raw.json`（7 页 × 2 引擎 × 2 轮） | pytest `::test_slow3g_log`；每页两轮平均，超阈值(>5s)标记 |
+| 2. 慢网条件下记录每个页面的首屏可见时间 | `slow3g/slow3g_timing_log.csv` + `evidence/slow3g/slow3g_raw.json`（7 页 × 2 引擎 × 2 轮）；慢网下懒加载与表单提交见 `evidence/slow3g/slow3g_lazy_forms.json` | pytest `::test_slow3g_log`；每页两轮平均，超阈值(>5s)标记 |
 | 3. 入会申请表单在三类设备上都能成功提交（测试环境） | `evidence/forms/form_submissions.json` + 截图 `evidence/forms/*_apply_success.png` | pytest `::test_form_submissions`；4 设备类（桌面/平板/双手机系统）全覆盖，含校验失败路径 |
 
 其他交付物：`issues/issue_list.md`（问题清单，2 条实测问题 + 懒加载专项结论）。
@@ -38,7 +38,7 @@ tools/                 站点生成脚本
 ## 运行环境（实测）
 
 - OS：Windows（win32）
-- Python 3.13.12；Playwright 1.62.0（浏览器内核 chromium-1255、webkit-2388）
+- Python 3.13.14；Playwright 1.65.2（浏览器内核 chromium-1255、webkit-2388）；pytest 9.2.0
 - XLSX 生成：openpyxl（`pip install -r requirements.txt`）
 - 无后端依赖：站点为纯静态 + 浏览器内接口桩，无数据库、无外部 SDK
 
@@ -65,7 +65,14 @@ python e2e/run_all.py                                     # 全量跑测+重建�
   （400ms 延迟 + 400 kbps 上下行），即开发者工具同源口径。
 - WebKit（iOS Safari 内核）：不支持 CDP，采用逐请求等效节流（400ms 延迟 + 按响应体大小折算
   传输时间），日志 `metric_used` 字段如实标注各轮实际采用的指标。
-- 首屏可见时间取值链：LCP（首选）→ FCP（兜底）→ loadEventEnd（最终兜底）。
+- 首屏可见时间取值链：LCP（首选）→ FCP（兜底）→ loadEventEnd（最终兜底）；
+  实测 Playwright 1.65.2 的 WebKit 内核同样支持 LCP，故两引擎记录均为 LCP 观测值。
+
+## 慢网下的懒加载与表单提交（范围句全三项）
+
+除首屏计时外，同在「慢速 3G」节流下执行：
+- 图片懒加载：7 页 × 2 引擎，逐图轮询等待真实加载（`evidence/slow3g/slow3g_lazy_forms.json` 的 `lazy` 块）；
+- 表单提交：参观预约 + 入会申请，两引擎各成功提交一次（同文件 `forms` 块，含提交耗时与记录号）。
 
 ## 接口对接点（依赖 S4-SITE 正式后端时替换）
 

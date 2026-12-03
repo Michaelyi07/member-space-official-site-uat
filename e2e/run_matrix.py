@@ -81,16 +81,11 @@ def check_page(page, base_url, page_file, shot_path, form_deep):
     if not_loaded:
         cell["issues"].append(f"懒加载未完成: {', '.join(not_loaded)}")
 
-    # 交互：导航点击真实跳转（跳到「关于」再返回）
-    try:
-        page.click('.main-nav a[href="about.html"]')
-        page.wait_for_url("**/about.html", timeout=8000)
-        cell["checks"]["nav_click_navigates"] = True
-    except Exception as e:
-        cell["checks"]["nav_click_navigates"] = False
-        cell["issues"].append(f"导航点击跳转失败: {type(e).__name__}")
-    page.go_back(wait_until="load")
+    # 截图：必须在本页自身状态下拍摄（导航跳转交互测试移到截图之后，
+    # 防止 go_back 后误拍其他页面 —— 独立审查 D1 修复）
     page.wait_for_timeout(300)
+    page.screenshot(path=str(shot_path), full_page=True, type="jpeg", quality=60)
+    cell["screenshot"] = str(shot_path.relative_to(ROOT)).replace("\\", "/")
 
     if form_deep:
         form_id = "booking-form" if page_file == "booking.html" else "apply-form"
@@ -115,9 +110,16 @@ def check_page(page, base_url, page_file, shot_path, form_deep):
         # 恢复干净状态
         page.reload(wait_until="load")
 
-    page.wait_for_timeout(300)
-    page.screenshot(path=str(shot_path), full_page=True, type="jpeg", quality=60)
-    cell["screenshot"] = str(shot_path.relative_to(ROOT)).replace("\\", "/")
+    # 交互：导航点击真实跳转（跳到「关于」；置于最后，不影响本页截图）
+    try:
+        page.click('.main-nav a[href="about.html"]')
+        page.wait_for_url("**/about.html", timeout=8000)
+        cell["checks"]["nav_click_navigates"] = True
+        page.go_back(wait_until="load")
+    except Exception as e:
+        cell["checks"]["nav_click_navigates"] = False
+        cell["issues"].append(f"导航点击跳转失败: {type(e).__name__}")
+
     if cell["console_errors"]:
         cell["issues"].append(f"控制台错误: {cell['console_errors'][:3]}")
     page.remove_listener("console", _console)

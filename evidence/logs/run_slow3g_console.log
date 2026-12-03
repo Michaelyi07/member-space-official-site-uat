@@ -1,213 +1,326 @@
-127.0.0.1 - - [03/Dec/2026 15:21:08] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:09] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:09] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:09] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:09] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:10] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:10] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:10] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:10] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:12] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:12] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:12] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:12] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:12] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:13] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:13] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:13] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:13] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:15] "GET /about.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:15] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:15] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:15] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:15] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:16] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:18] "GET /about.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:19] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:19] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:19] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:19] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:19] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:21] "GET /spaces.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:22] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:22] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:22] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:22] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:23] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:23] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:23] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:23] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:23] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:23] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:25] "GET /spaces.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:25] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:25] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:25] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:25] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:26] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:26] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:26] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:26] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:26] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:26] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:28] "GET /events.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:28] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:28] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:28] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:28] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:31] "GET /events.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:32] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:32] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:32] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:32] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:34] "GET /stats.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:35] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:35] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:35] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:35] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:38] "GET /stats.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:38] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:38] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:38] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:38] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:41] "GET /booking.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:41] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:41] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:41] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:41] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:44] "GET /booking.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:45] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:45] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:45] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:45] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:47] "GET /apply.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:48] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:48] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:48] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:48] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:53] "GET /apply.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:54] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:54] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:54] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:21:54] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:01] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:01] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:01] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:01] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:01] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:03] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:03] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:03] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:03] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:04] "GET /index.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:05] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:05] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:05] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:05] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:05] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:05] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:05] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:05] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:09] "GET /about.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:09] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:09] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:09] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:09] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:10] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:12] "GET /about.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:12] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:12] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:12] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:12] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:13] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:17] "GET /spaces.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:18] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:18] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:18] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:18] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:19] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:19] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:19] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:19] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:19] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:19] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:22] "GET /spaces.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:22] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:22] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:22] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:22] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:23] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:23] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:23] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:23] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:23] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:23] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:25] "GET /events.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:26] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:26] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:26] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:26] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:29] "GET /events.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:29] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:29] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:29] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:29] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:32] "GET /stats.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:32] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:32] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:32] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:32] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:39] "GET /stats.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:39] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:40] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:40] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:40] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:42] "GET /booking.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:43] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:43] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:43] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:43] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:46] "GET /booking.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:46] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:46] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:46] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:46] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:49] "GET /apply.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:49] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:49] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:49] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:49] "GET /assets/js/main.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:52] "GET /apply.html HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:53] "GET /assets/css/style.css HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:53] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:53] "GET /assets/js/forms.js HTTP/1.1" 200 -
-127.0.0.1 - - [03/Dec/2026 15:22:53] "GET /assets/js/main.js HTTP/1.1" 200 -
-[chromium] 首页 run1: 2.22s (LCP)
-[chromium] 首页 run2: 2.22s (LCP)
-[chromium] 关于 run1: 1.26s (LCP)
-[chromium] 关于 run2: 1.36s (LCP)
-[chromium] 空间介绍 run1: 2.28s (LCP)
-[chromium] 空间介绍 run2: 2.24s (LCP)
-[chromium] 活动日历 run1: 1.27s (LCP)
+127.0.0.1 - - [03/Dec/2026 15:58:31] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:31] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:31] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:31] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:31] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:32] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:32] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:32] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:32] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:35] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:36] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:36] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:36] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:36] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:36] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:36] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:36] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:36] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:39] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:39] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:39] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:39] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:39] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:40] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:42] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:42] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:42] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:42] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:42] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:43] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:45] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:46] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:48] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:49] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:49] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:49] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:49] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:50] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:50] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:50] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:50] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:50] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:50] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:51] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:52] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:52] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:52] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:52] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:55] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:55] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:55] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:55] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:55] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:58] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:58] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:58] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:58] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:58:58] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:01] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:01] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:01] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:01] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:01] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:04] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:04] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:05] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:05] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:05] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:07] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:08] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:08] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:08] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:08] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:10] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:11] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:11] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:11] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:11] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:14] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:14] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:14] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:14] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:14] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:18] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:18] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:18] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:18] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:18] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:19] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:19] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:19] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:19] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:21] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:21] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:21] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:21] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:21] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:22] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:22] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:22] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:22] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:24] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:24] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:24] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:24] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:24] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:25] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:27] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:27] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:27] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:27] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:27] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:28] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:30] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:30] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:30] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:30] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:30] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:31] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:31] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:31] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:31] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:31] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:31] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:33] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:34] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:37] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:37] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:37] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:37] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:37] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:40] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:40] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:40] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:40] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:40] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:43] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:44] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:44] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:44] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:44] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:46] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:47] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:47] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:47] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:47] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:50] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:50] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:50] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:50] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:50] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:53] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:54] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:54] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:54] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:54] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:56] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:57] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:57] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:57] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:59:57] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:00] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:00] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:00] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:00] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:00] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:03] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:04] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:04] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:04] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:04] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:05] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:05] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:05] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:05] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:07] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:08] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:08] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:08] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:08] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:09] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:11] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:12] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:12] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:12] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:12] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:13] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:13] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:13] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:13] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:13] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:13] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:15] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:16] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:16] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:16] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:16] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:17] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:18] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:18] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:18] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:18] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:19] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:19] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:19] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:19] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:19] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:21] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:21] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:21] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:21] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:21] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:22] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:23] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:23] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:23] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:23] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:25] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:26] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:26] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:26] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:26] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:28] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:29] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:29] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:29] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:29] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:30] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:30] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:30] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:30] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:33] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:34] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:34] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:34] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:34] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:34] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:37] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:38] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:38] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:38] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:38] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:39] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:39] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:39] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:39] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:39] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:39] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:43] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:43] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:43] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:43] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:43] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:46] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:47] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:47] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:47] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:47] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:48] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:49] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:49] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:49] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:49] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:53] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:53] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:53] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:53] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:53] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:55] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:55] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:55] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:55] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:55] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:58] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:58] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:58] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:58] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 16:00:58] "GET /assets/js/main.js HTTP/1.1" 200 -
+[chromium] 首页 run1: 2.3s (LCP)
+[chromium] 首页 run2: 2.41s (LCP)
+[chromium] 关于 run1: 1.35s (LCP)
+[chromium] 关于 run2: 1.31s (LCP)
+[chromium] 空间介绍 run1: 2.22s (LCP)
+[chromium] 空间介绍 run2: 2.28s (LCP)
+[chromium] 活动日历 run1: 1.3s (LCP)
 [chromium] 活动日历 run2: 1.27s (LCP)
-[chromium] 产业方向统计 run1: 1.32s (LCP)
-[chromium] 产业方向统计 run2: 1.28s (LCP)
-[chromium] 参观预约 run1: 1.49s (LCP)
-[chromium] 参观预约 run2: 1.28s (LCP)
-[chromium] 入会申请 run1: 1.37s (LCP)
-[chromium] 入会申请 run2: 1.32s (LCP)
-[webkit] 首页 run1: 2.47s (LCP)
-[webkit] 首页 run2: 1.57s (LCP)
-[webkit] 关于 run1: 1.59s (LCP)
-[webkit] 关于 run2: 1.54s (LCP)
-[webkit] 空间介绍 run1: 2.0s (LCP)
-[webkit] 空间介绍 run2: 1.79s (LCP)
-[webkit] 活动日历 run1: 1.11s (LCP)
-[webkit] 活动日历 run2: 1.07s (LCP)
-[webkit] 产业方向统计 run1: 1.11s (LCP)
-[webkit] 产业方向统计 run2: 1.12s (LCP)
-[webkit] 参观预约 run1: 1.11s (LCP)
+[chromium] 产业方向统计 run1: 1.34s (LCP)
+[chromium] 产业方向统计 run2: 1.3s (LCP)
+[chromium] 参观预约 run1: 1.48s (LCP)
+[chromium] 参观预约 run2: 1.3s (LCP)
+[chromium] 入会申请 run1: 1.26s (LCP)
+[chromium] 入会申请 run2: 1.31s (LCP)
+[webkit] 首页 run1: 1.59s (LCP)
+[webkit] 首页 run2: 1.58s (LCP)
+[webkit] 关于 run1: 1.53s (LCP)
+[webkit] 关于 run2: 1.51s (LCP)
+[webkit] 空间介绍 run1: 1.58s (LCP)
+[webkit] 空间介绍 run2: 1.6s (LCP)
+[webkit] 活动日历 run1: 1.04s (LCP)
+[webkit] 活动日历 run2: 1.06s (LCP)
+[webkit] 产业方向统计 run1: 1.05s (LCP)
+[webkit] 产业方向统计 run2: 1.05s (LCP)
+[webkit] 参观预约 run1: 1.08s (LCP)
 [webkit] 参观预约 run2: 1.07s (LCP)
-[webkit] 入会申请 run1: 1.12s (LCP)
-[webkit] 入会申请 run2: 1.06s (LCP)
+[webkit] 入会申请 run1: 1.07s (LCP)
+[webkit] 入会申请 run2: 1.07s (LCP)
+slow3g extras: lazy_rows=14 form_rows=4 -> .\evidence\slow3g\slow3g_lazy_forms.json
 rows=14 flagged_over_threshold=无 -> .\evidence\slow3g\slow3g_raw.json

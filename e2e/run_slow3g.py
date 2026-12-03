@@ -7,14 +7,16 @@
 - WebKit：不支持 CDP，采用逐请求等效节流（route 层：400ms 延迟 + 按响应体大小折算传输时间；
   async 实现，不阻塞事件循环）。
 
-首屏可见时间（first_screen_s）取值链：LCP（Chromium）→ FCP（WebKit，Safari 支持的 paint timing）
-→ loadEventEnd 兜底；metric_used 字段如实标注实际采用的指标。
+首屏可见时间（first_screen_s）取值链：LCP（首选）→ FCP → loadEventEnd 兜底，
+metric_used 字段如实标注各轮实际采用的指标。实测（Playwright 1.65.2）WebKit 内核
+同样支持 LCP，故两引擎的 metric_used 均为 LCP 观测值，非预写。
 输出：evidence/slow3g/slow3g_raw.json
 """
 import asyncio
 import json
 import pathlib
 import sys
+import time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from devices import FIRST_SCREEN_THRESHOLD_S, PAGES, SLOW3G, launch
@@ -72,6 +74,7 @@ def make_webkit_handler():
 
 async def main():
     results = []
+    extras = None
     async with async_playwright() as p:
         with serve_site(str(SITE), 8322) as base_url:
             for engine_key in ("chromium", "webkit"):
@@ -93,10 +96,90 @@ async def main():
                         "over_threshold": avg > FIRST_SCREEN_THRESHOLD_S,
                     })
                 await browser.close()
+            # ---- 慢网下懒加载与表单提交检查（范围句第二、三项，独立审查 D2 修复） ----
+            extras = await run_slow3g_extras(p, base_url)
+    extras_path = OUT / "slow3g_lazy_forms.json"
+    extras_path.write_text(json.dumps(extras, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"slow3g extras: lazy_rows={len(extras['lazy'])} form_rows={len(extras['forms'])} -> {extras_path}")
+
     out = OUT / "slow3g_raw.json"
     out.write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
     flagged = [r["page"] for r in results if r["over_threshold"]]
     print(f"rows={len(results)} flagged_over_threshold={flagged or '无'} -> {out}")
+
+
+async def throttled_page(browser, engine_key):
+    ctx = await browser.new_context(viewport={"width": 1366, "height": 768})
+    page = await ctx.new_page()
+    if engine_key == "chromium":
+        await throttle_chromium(page)
+    else:
+        await page.route("**/*", make_webkit_handler())
+    return ctx, page
+
+
+async def run_slow3g_extras(p, base_url):
+    """慢速 3G 下的图片懒加载检查（7 页 × 2 引擎）与表单提交检查（参观预约 + 入会申请 × 2 引擎）。"""
+    extras = {"lazy": [], "forms": []}
+    for engine_key in ("chromium", "webkit"):
+        browser = await launch(p, engine_key)
+        for page_file, label in PAGES:
+            ctx, page = await throttled_page(browser, engine_key)
+            await page.goto(f"{base_url}/{page_file}", wait_until="load", timeout=120000)
+            await page.evaluate("() => window.scrollTo(0, document.body.scrollHeight)")
+            # 慢网下逐图轮询等待真实加载完成（最多 90s）
+            imgs = page.locator("img.lazy")
+            n_imgs = await imgs.count()
+            loaded = 0
+            deadline = 90
+            waited = 0
+            while waited < deadline:
+                loaded = 0
+                for i in range(n_imgs):
+                    el = imgs.nth(i)
+                    st = await el.get_attribute("data-lazy-state")
+                    nw = await el.evaluate("e => e.naturalWidth")
+                    if st == "loaded" and nw > 0:
+                        loaded += 1
+                if n_imgs == 0 or loaded == n_imgs:
+                    break
+                await page.wait_for_timeout(2000)
+                waited += 2
+            extras["lazy"].append({
+                "engine": engine_key, "page": label, "page_file": page_file,
+                "images_total": n_imgs, "images_loaded": loaded,
+                "all_loaded": n_imgs == 0 or loaded == n_imgs,
+                "waited_s": waited,
+            })
+            await ctx.close()
+        # 表单提交（慢网下成功提交一次）
+        for kind, cfg in (("booking", "booking.html"), ("apply", "apply.html")):
+            ctx, page = await throttled_page(browser, engine_key)
+            form_id = "booking-form" if kind == "booking" else "apply-form"
+            await page.goto(f"{base_url}/{cfg}", wait_until="load", timeout=120000)
+            form = page.locator(f"#{form_id}")
+            await form.locator("[name=name]").fill("张三")
+            await form.locator("[name=phone]").fill("13800138000")
+            await form.locator("[name=company]").fill("示例智造有限公司")
+            if kind == "booking":
+                await form.locator("[name=date]").fill("2026-12-10")
+                await form.locator("[name=note]").fill("慢网提交测试（虚构数据）")
+            else:
+                await form.locator("[name=industry]").select_option("智能制造")
+                await form.locator("[name=intro]").fill("慢网提交测试（虚构数据）")
+            t0 = time.time()
+            await form.locator("[type=submit]").click()
+            await page.locator(f"#{form_id}-success").wait_for(state="visible", timeout=120000)
+            elapsed = round(time.time() - t0, 1)
+            record_id = (await page.locator(f"#{form_id}-record-id").text_content()).strip()
+            extras["forms"].append({
+                "engine": engine_key, "form": kind,
+                "record_id": record_id, "submit_elapsed_s": elapsed,
+                "success": record_id.startswith("REC-"),
+            })
+            await ctx.close()
+        await browser.close()
+    return extras
 
 
 async def run_once(browser, engine_key, url):

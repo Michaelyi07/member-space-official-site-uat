@@ -137,9 +137,9 @@
         "loaded": 0,
         "all_loaded": true
       },
-      "nav_click_navigates": true,
       "field_focus_state": true,
-      "validation_message_visible": true
+      "validation_message_visible": true,
+      "nav_click_navigates": true
     },
     "issues": [],
     "console_errors": [],
@@ -164,9 +164,9 @@
         "loaded": 0,
         "all_loaded": true
       },
-      "nav_click_navigates": true,
       "field_focus_state": true,
-      "validation_message_visible": true
+      "validation_message_visible": true,
+      "nav_click_navigates": true
     },
     "issues": [],
     "console_errors": [],
@@ -316,9 +316,9 @@
         "loaded": 0,
         "all_loaded": true
       },
-      "nav_click_navigates": true,
       "field_focus_state": true,
-      "validation_message_visible": true
+      "validation_message_visible": true,
+      "nav_click_navigates": true
     },
     "issues": [],
     "console_errors": [],
@@ -343,9 +343,9 @@
         "loaded": 0,
         "all_loaded": true
       },
-      "nav_click_navigates": true,
       "field_focus_state": true,
-      "validation_message_visible": true
+      "validation_message_visible": true,
+      "nav_click_navigates": true
     },
     "issues": [],
     "console_errors": [],
@@ -497,9 +497,9 @@
         "loaded": 0,
         "all_loaded": true
       },
-      "nav_click_navigates": true,
       "field_focus_state": true,
-      "validation_message_visible": true
+      "validation_message_visible": true,
+      "nav_click_navigates": true
     },
     "issues": [],
     "console_errors": [],
@@ -524,9 +524,9 @@
         "loaded": 0,
         "all_loaded": true
       },
-      "nav_click_navigates": true,
       "field_focus_state": true,
-      "validation_message_visible": true
+      "validation_message_visible": true,
+      "nav_click_navigates": true
     },
     "issues": [],
     "console_errors": [],
@@ -678,9 +678,9 @@
         "loaded": 0,
         "all_loaded": true
       },
-      "nav_click_navigates": true,
       "field_focus_state": true,
-      "validation_message_visible": true
+      "validation_message_visible": true,
+      "nav_click_navigates": true
     },
     "issues": [],
     "console_errors": [],
@@ -705,9 +705,9 @@
         "loaded": 0,
         "all_loaded": true
       },
-      "nav_click_navigates": true,
       "field_focus_state": true,
-      "validation_message_visible": true
+      "validation_message_visible": true,
+      "nav_click_navigates": true
     },
     "issues": [],
     "console_errors": [],

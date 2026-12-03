@@ -74,6 +74,20 @@ def test_slow3g_log():
     assert all(len(x["runs"]) == 2 for x in raw)
 
 
+def test_slow3g_lazy_and_forms():
+    """范围句：慢速 3G 下的图片懒加载与表单提交（7页×2引擎懒加载 + 2表单×2引擎提交）。"""
+    data = json.loads((ROOT / "evidence" / "slow3g" / "slow3g_lazy_forms.json").read_text(encoding="utf-8"))
+    lazy = data["lazy"]
+    assert len(lazy) == 14
+    assert {(r["engine"], r["page_file"]) for r in lazy} == {
+        (e, p) for e in ("chromium", "webkit") for p in PAGES}
+    assert all(r["all_loaded"] for r in lazy), "慢网下存在懒加载未完成页面"
+    forms = data["forms"]
+    assert {(r["engine"], r["form"]) for r in forms} == {
+        (e, f) for e in ("chromium", "webkit") for f in ("booking", "apply")}
+    assert all(r["success"] and r["record_id"].startswith("REC-") for r in forms)
+
+
 def test_form_submissions():
     """AC3：入会申请表单在三类设备（实测 4 类）成功提交 + 校验失败路径。"""
     data = json.loads(FORMS_JSON.read_text(encoding="utf-8"))

@@ -1,0 +1,160 @@
+{
+  "lazy": [
+    {
+      "engine": "chromium",
+      "page": "首页",
+      "page_file": "index.html",
+      "images_total": 4,
+      "images_loaded": 4,
+      "all_loaded": true,
+      "waited_s": 2
+    },
+    {
+      "engine": "chromium",
+      "page": "关于",
+      "page_file": "about.html",
+      "images_total": 1,
+      "images_loaded": 1,
+      "all_loaded": true,
+      "waited_s": 2
+    },
+    {
+      "engine": "chromium",
+      "page": "空间介绍",
+      "page_file": "spaces.html",
+      "images_total": 6,
+      "images_loaded": 6,
+      "all_loaded": true,
+      "waited_s": 2
+    },
+    {
+      "engine": "chromium",
+      "page": "活动日历",
+      "page_file": "events.html",
+      "images_total": 0,
+      "images_loaded": 0,
+      "all_loaded": true,
+      "waited_s": 0
+    },
+    {
+      "engine": "chromium",
+      "page": "产业方向统计",
+      "page_file": "stats.html",
+      "images_total": 0,
+      "images_loaded": 0,
+      "all_loaded": true,
+      "waited_s": 0
+    },
+    {
+      "engine": "chromium",
+      "page": "参观预约",
+      "page_file": "booking.html",
+      "images_total": 0,
+      "images_loaded": 0,
+      "all_loaded": true,
+      "waited_s": 0
+    },
+    {
+      "engine": "chromium",
+      "page": "入会申请",
+      "page_file": "apply.html",
+      "images_total": 0,
+      "images_loaded": 0,
+      "all_loaded": true,
+      "waited_s": 0
+    },
+    {
+      "engine": "webkit",
+      "page": "首页",
+      "page_file": "index.html",
+      "images_total": 4,
+      "images_loaded": 4,
+      "all_loaded": true,
+      "waited_s": 2
+    },
+    {
+      "engine": "webkit",
+      "page": "关于",
+      "page_file": "about.html",
+      "images_total": 1,
+      "images_loaded": 1,
+      "all_loaded": true,
+      "waited_s": 2
+    },
+    {
+      "engine": "webkit",
+      "page": "空间介绍",
+      "page_file": "spaces.html",
+      "images_total": 6,
+      "images_loaded": 6,
+      "all_loaded": true,
+      "waited_s": 2
+    },
+    {
+      "engine": "webkit",
+      "page": "活动日历",
+      "page_file": "events.html",
+      "images_total": 0,
+      "images_loaded": 0,
+      "all_loaded": true,
+      "waited_s": 0
+    },
+    {
+      "engine": "webkit",
+      "page": "产业方向统计",
+      "page_file": "stats.html",
+      "images_total": 0,
+      "images_loaded": 0,
+      "all_loaded": true,
+      "waited_s": 0
+    },
+    {
+      "engine": "webkit",
+      "page": "参观预约",
+      "page_file": "booking.html",
+      "images_total": 0,
+      "images_loaded": 0,
+      "all_loaded": true,
+      "waited_s": 0
+    },
+    {
+      "engine": "webkit",
+      "page": "入会申请",
+      "page_file": "apply.html",
+      "images_total": 0,
+      "images_loaded": 0,
+      "all_loaded": true,
+      "waited_s": 0
+    }
+  ],
+  "forms": [
+    {
+      "engine": "chromium",
+      "form": "booking",
+      "record_id": "REC-4dc2-4db6-aba4-mx79ltb4",
+      "submit_elapsed_s": 0.9,
+      "success": true
+    },
+    {
+      "engine": "chromium",
+      "form": "apply",
+      "record_id": "REC-d8fb-4660-8d66-mx79lvj7",
+      "submit_elapsed_s": 0.4,
+      "success": true
+    },
+    {
+      "engine": "webkit",
+      "form": "booking",
+      "record_id": "REC-1870-4f9f-88ca-mx79mi62",
+      "submit_elapsed_s": 0.5,
+      "success": true
+    },
+    {
+      "engine": "webkit",
+      "form": "apply",
+      "record_id": "REC-35c6-403c-a4c5-mx79ml0d",
+      "submit_elapsed_s": 0.7,
+      "success": true
+    }
+  ]
+}
