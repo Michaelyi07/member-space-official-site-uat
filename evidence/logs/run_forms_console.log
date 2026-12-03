@@ -1,0 +1,35 @@
+127.0.0.1 - - [03/Dec/2026 15:23:43] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:43] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:43] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:44] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:44] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:46] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:50] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:50] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:50] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:50] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:50] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:53] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:57] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:57] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:57] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:57] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:57] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:23:59] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:24:00] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:24:01] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:24:04] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:24:04] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:24:04] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:24:04] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:24:04] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:24:08] "GET /booking.html HTTP/1.1" 200 -
+[PASS] desktop apply: REC-f2db-4d8c-871f-mx78ao07
+[PASS] desktop booking: REC-f3eb-48a7-ac52-mx78apvt
+[PASS] tablet apply: REC-9511-473c-a385-mx78at0e
+[PASS] tablet booking: REC-714a-47ae-b1dc-mx78auz6
+[PASS] mobile_ios_safari apply: REC-0f9d-4616-b82b-mx78aymq
+[PASS] mobile_ios_safari booking: REC-07a7-4ac7-bcc0-mx78b0h0
+[PASS] mobile_android_chrome apply: REC-c3df-4520-9293-mx78b3se
+[PASS] mobile_android_chrome booking: REC-e56f-4a7d-bda6-mx78b6g4
+runs=8 pass=8 -> D:\WorkBuddyProjects\clawhunt\deliverables\3226_site_uat\evidence\forms\form_submissions.json

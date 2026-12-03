@@ -1,0 +1,394 @@
+[
+  {
+    "engine": "chromium",
+    "page": "首页",
+    "page_file": "index.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 2.22,
+        "metric_used": "LCP",
+        "lcp_s": 2.22,
+        "fcp_s": 1.37,
+        "dom_content_loaded_s": 1.31,
+        "load_event_end_s": 1.31
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 2.22,
+        "metric_used": "LCP",
+        "lcp_s": 2.22,
+        "fcp_s": 1.37,
+        "dom_content_loaded_s": 1.35,
+        "load_event_end_s": 1.35
+      }
+    ],
+    "avg_first_screen_s": 2.22,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "chromium",
+    "page": "关于",
+    "page_file": "about.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.26,
+        "metric_used": "LCP",
+        "lcp_s": 1.26,
+        "fcp_s": 1.26,
+        "dom_content_loaded_s": 1.23,
+        "load_event_end_s": 1.23
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.36,
+        "metric_used": "LCP",
+        "lcp_s": 1.36,
+        "fcp_s": 1.36,
+        "dom_content_loaded_s": 1.35,
+        "load_event_end_s": 1.35
+      }
+    ],
+    "avg_first_screen_s": 1.31,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "chromium",
+    "page": "空间介绍",
+    "page_file": "spaces.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 2.28,
+        "metric_used": "LCP",
+        "lcp_s": 2.28,
+        "fcp_s": 1.31,
+        "dom_content_loaded_s": 1.3,
+        "load_event_end_s": 1.3
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 2.24,
+        "metric_used": "LCP",
+        "lcp_s": 2.24,
+        "fcp_s": 1.34,
+        "dom_content_loaded_s": 1.32,
+        "load_event_end_s": 1.32
+      }
+    ],
+    "avg_first_screen_s": 2.26,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "chromium",
+    "page": "活动日历",
+    "page_file": "events.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.27,
+        "metric_used": "LCP",
+        "lcp_s": 1.27,
+        "fcp_s": 1.27,
+        "dom_content_loaded_s": 1.24,
+        "load_event_end_s": 1.24
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.27,
+        "metric_used": "LCP",
+        "lcp_s": 1.27,
+        "fcp_s": 1.27,
+        "dom_content_loaded_s": 1.25,
+        "load_event_end_s": 1.25
+      }
+    ],
+    "avg_first_screen_s": 1.27,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "chromium",
+    "page": "产业方向统计",
+    "page_file": "stats.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.32,
+        "metric_used": "LCP",
+        "lcp_s": 1.32,
+        "fcp_s": 1.32,
+        "dom_content_loaded_s": 1.29,
+        "load_event_end_s": 1.29
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.28,
+        "metric_used": "LCP",
+        "lcp_s": 1.28,
+        "fcp_s": 1.28,
+        "dom_content_loaded_s": 1.27,
+        "load_event_end_s": 1.27
+      }
+    ],
+    "avg_first_screen_s": 1.3,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "chromium",
+    "page": "参观预约",
+    "page_file": "booking.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.49,
+        "metric_used": "LCP",
+        "lcp_s": 1.49,
+        "fcp_s": 1.49,
+        "dom_content_loaded_s": 1.26,
+        "load_event_end_s": 1.26
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.28,
+        "metric_used": "LCP",
+        "lcp_s": 1.28,
+        "fcp_s": 1.28,
+        "dom_content_loaded_s": 1.26,
+        "load_event_end_s": 1.26
+      }
+    ],
+    "avg_first_screen_s": 1.39,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "chromium",
+    "page": "入会申请",
+    "page_file": "apply.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.37,
+        "metric_used": "LCP",
+        "lcp_s": 1.37,
+        "fcp_s": 1.37,
+        "dom_content_loaded_s": 1.34,
+        "load_event_end_s": 1.34
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.32,
+        "metric_used": "LCP",
+        "lcp_s": 1.32,
+        "fcp_s": 1.32,
+        "dom_content_loaded_s": 1.29,
+        "load_event_end_s": 1.29
+      }
+    ],
+    "avg_first_screen_s": 1.35,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "webkit",
+    "page": "首页",
+    "page_file": "index.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 2.47,
+        "metric_used": "LCP",
+        "lcp_s": 2.47,
+        "fcp_s": 1.88,
+        "dom_content_loaded_s": 1.16,
+        "load_event_end_s": 1.78
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.57,
+        "metric_used": "LCP",
+        "lcp_s": 1.57,
+        "fcp_s": 1.07,
+        "dom_content_loaded_s": 1.05,
+        "load_event_end_s": 1.05
+      }
+    ],
+    "avg_first_screen_s": 2.02,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "webkit",
+    "page": "关于",
+    "page_file": "about.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.59,
+        "metric_used": "LCP",
+        "lcp_s": 1.59,
+        "fcp_s": 1.08,
+        "dom_content_loaded_s": 1.03,
+        "load_event_end_s": 1.04
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.54,
+        "metric_used": "LCP",
+        "lcp_s": 1.54,
+        "fcp_s": 1.05,
+        "dom_content_loaded_s": 1.03,
+        "load_event_end_s": 1.04
+      }
+    ],
+    "avg_first_screen_s": 1.56,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "webkit",
+    "page": "空间介绍",
+    "page_file": "spaces.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 2.0,
+        "metric_used": "LCP",
+        "lcp_s": 2.0,
+        "fcp_s": 1.44,
+        "dom_content_loaded_s": 1.37,
+        "load_event_end_s": 1.38
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.79,
+        "metric_used": "LCP",
+        "lcp_s": 1.79,
+        "fcp_s": 1.18,
+        "dom_content_loaded_s": 1.14,
+        "load_event_end_s": 1.14
+      }
+    ],
+    "avg_first_screen_s": 1.9,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "webkit",
+    "page": "活动日历",
+    "page_file": "events.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.11,
+        "metric_used": "LCP",
+        "lcp_s": 1.11,
+        "fcp_s": 1.11,
+        "dom_content_loaded_s": 1.07,
+        "load_event_end_s": 1.08
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.07,
+        "metric_used": "LCP",
+        "lcp_s": 1.07,
+        "fcp_s": 1.07,
+        "dom_content_loaded_s": 1.05,
+        "load_event_end_s": 1.05
+      }
+    ],
+    "avg_first_screen_s": 1.09,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "webkit",
+    "page": "产业方向统计",
+    "page_file": "stats.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.11,
+        "metric_used": "LCP",
+        "lcp_s": 1.11,
+        "fcp_s": 1.11,
+        "dom_content_loaded_s": 1.08,
+        "load_event_end_s": 1.08
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.12,
+        "metric_used": "LCP",
+        "lcp_s": 1.12,
+        "fcp_s": 1.12,
+        "dom_content_loaded_s": 1.08,
+        "load_event_end_s": 1.09
+      }
+    ],
+    "avg_first_screen_s": 1.12,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "webkit",
+    "page": "参观预约",
+    "page_file": "booking.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.11,
+        "metric_used": "LCP",
+        "lcp_s": 1.11,
+        "fcp_s": 1.11,
+        "dom_content_loaded_s": 1.05,
+        "load_event_end_s": 1.08
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.07,
+        "metric_used": "LCP",
+        "lcp_s": 1.07,
+        "fcp_s": 1.07,
+        "dom_content_loaded_s": 1.05,
+        "load_event_end_s": 1.05
+      }
+    ],
+    "avg_first_screen_s": 1.09,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  },
+  {
+    "engine": "webkit",
+    "page": "入会申请",
+    "page_file": "apply.html",
+    "runs": [
+      {
+        "http_status": 200,
+        "first_screen_s": 1.12,
+        "metric_used": "LCP",
+        "lcp_s": 1.12,
+        "fcp_s": 1.12,
+        "dom_content_loaded_s": 1.08,
+        "load_event_end_s": 1.1
+      },
+      {
+        "http_status": 200,
+        "first_screen_s": 1.06,
+        "metric_used": "LCP",
+        "lcp_s": 1.06,
+        "fcp_s": 1.06,
+        "dom_content_loaded_s": 1.04,
+        "load_event_end_s": 1.05
+      }
+    ],
+    "avg_first_screen_s": 1.09,
+    "threshold_s": 5.0,
+    "over_threshold": false
+  }
+]

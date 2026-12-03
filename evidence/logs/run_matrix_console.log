@@ -1,0 +1,108 @@
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:44] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:46] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:47] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:50] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:50] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:52] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:54] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:27:57] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:00] "GET /booking.html HTTP/1.1" 304 -
+127.0.0.1 - - [03/Dec/2026 15:28:00] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:03] "GET /apply.html HTTP/1.1" 304 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:05] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:07] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:08] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:11] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:11] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:13] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:16] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:18] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:21] "GET /booking.html HTTP/1.1" 304 -
+127.0.0.1 - - [03/Dec/2026 15:28:22] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:24] "GET /apply.html HTTP/1.1" 304 -
+127.0.0.1 - - [03/Dec/2026 15:28:29] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:29] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:29] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:29] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:29] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:30] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:30] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:31] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:31] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:32] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:32] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:33] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:33] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:34] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:36] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:36] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:40] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:42] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:44] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:47] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:48] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:51] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:52] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:53] "GET /assets/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:53] "GET /assets/js/mock-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:53] "GET /assets/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:53] "GET /assets/js/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:53] "GET /assets/img/space-02.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:53] "GET /assets/img/space-03.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:53] "GET /assets/img/space-04.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:54] "GET /assets/img/space-01.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:55] "GET /about.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:56] "GET /assets/img/space-05.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:58] "GET /spaces.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:28:59] "GET /assets/img/space-06.svg HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:29:02] "GET /events.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:29:04] "GET /stats.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:29:06] "GET /booking.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:29:09] "GET /booking.html HTTP/1.1" 304 -
+127.0.0.1 - - [03/Dec/2026 15:29:10] "GET /apply.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 15:29:13] "GET /apply.html HTTP/1.1" 304 -
+[PASS] desktop::index.html
+[PASS] desktop::about.html
+[PASS] desktop::spaces.html
+[PASS] desktop::events.html
+[PASS] desktop::stats.html
+[PASS] desktop::booking.html
+[PASS] desktop::apply.html
+[PASS] tablet::index.html
+[PASS] tablet::about.html
+[PASS] tablet::spaces.html
+[PASS] tablet::events.html
+[PASS] tablet::stats.html
+[PASS] tablet::booking.html
+[PASS] tablet::apply.html
+[PASS] mobile_ios_safari::index.html
+[ISSUE: 横向溢出 266px] mobile_ios_safari::about.html
+[PASS] mobile_ios_safari::spaces.html
+[PASS] mobile_ios_safari::events.html
+[PASS] mobile_ios_safari::stats.html
+[PASS] mobile_ios_safari::booking.html
+[PASS] mobile_ios_safari::apply.html
+[PASS] mobile_android_chrome::index.html
+[ISSUE: 横向溢出 263px] mobile_android_chrome::about.html
+[PASS] mobile_android_chrome::spaces.html
+[PASS] mobile_android_chrome::events.html
+[PASS] mobile_android_chrome::stats.html
+[PASS] mobile_android_chrome::booking.html
+[PASS] mobile_android_chrome::apply.html
+cells=28 pass=26 issue=2 -> D:\WorkBuddyProjects\clawhunt\deliverables\3226_site_uat\evidence\matrix\matrix_raw.json

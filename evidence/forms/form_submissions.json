@@ -1,0 +1,162 @@
+[
+  {
+    "form": "apply",
+    "form_label": "入会申请",
+    "device": "桌面",
+    "device_key": "desktop",
+    "submit_result": {
+      "record_id": "REC-f2db-4d8c-871f-mx78ao07",
+      "record_in_storage": 1
+    },
+    "success_screenshot": "desktop_apply_success.png",
+    "validation_path": {
+      "error_messages": [
+        "姓名不能为空",
+        "手机号格式不正确（11 位大陆手机号）"
+      ],
+      "error_count": 2
+    },
+    "validation_screenshot": "desktop_apply_validation_failure.png",
+    "pass": true
+  },
+  {
+    "form": "booking",
+    "form_label": "参观预约",
+    "device": "桌面",
+    "device_key": "desktop",
+    "submit_result": {
+      "record_id": "REC-f3eb-48a7-ac52-mx78apvt",
+      "record_in_storage": 1
+    },
+    "success_screenshot": "desktop_booking_success.png",
+    "validation_path": {
+      "error_messages": [
+        "姓名不能为空",
+        "手机号格式不正确（11 位大陆手机号）"
+      ],
+      "error_count": 2
+    },
+    "validation_screenshot": "desktop_booking_validation_failure.png",
+    "pass": true
+  },
+  {
+    "form": "apply",
+    "form_label": "入会申请",
+    "device": "平板",
+    "device_key": "tablet",
+    "submit_result": {
+      "record_id": "REC-9511-473c-a385-mx78at0e",
+      "record_in_storage": 1
+    },
+    "success_screenshot": "tablet_apply_success.png",
+    "validation_path": {
+      "error_messages": [
+        "姓名不能为空",
+        "手机号格式不正确（11 位大陆手机号）"
+      ],
+      "error_count": 2
+    },
+    "validation_screenshot": "tablet_apply_validation_failure.png",
+    "pass": true
+  },
+  {
+    "form": "booking",
+    "form_label": "参观预约",
+    "device": "平板",
+    "device_key": "tablet",
+    "submit_result": {
+      "record_id": "REC-714a-47ae-b1dc-mx78auz6",
+      "record_in_storage": 1
+    },
+    "success_screenshot": "tablet_booking_success.png",
+    "validation_path": {
+      "error_messages": [
+        "姓名不能为空",
+        "手机号格式不正确（11 位大陆手机号）"
+      ],
+      "error_count": 2
+    },
+    "validation_screenshot": "tablet_booking_validation_failure.png",
+    "pass": true
+  },
+  {
+    "form": "apply",
+    "form_label": "入会申请",
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "submit_result": {
+      "record_id": "REC-0f9d-4616-b82b-mx78aymq",
+      "record_in_storage": 1
+    },
+    "success_screenshot": "mobile_ios_safari_apply_success.png",
+    "validation_path": {
+      "error_messages": [
+        "姓名不能为空",
+        "手机号格式不正确（11 位大陆手机号）"
+      ],
+      "error_count": 2
+    },
+    "validation_screenshot": "mobile_ios_safari_apply_validation_failure.png",
+    "pass": true
+  },
+  {
+    "form": "booking",
+    "form_label": "参观预约",
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "submit_result": {
+      "record_id": "REC-07a7-4ac7-bcc0-mx78b0h0",
+      "record_in_storage": 1
+    },
+    "success_screenshot": "mobile_ios_safari_booking_success.png",
+    "validation_path": {
+      "error_messages": [
+        "姓名不能为空",
+        "手机号格式不正确（11 位大陆手机号）"
+      ],
+      "error_count": 2
+    },
+    "validation_screenshot": "mobile_ios_safari_booking_validation_failure.png",
+    "pass": true
+  },
+  {
+    "form": "apply",
+    "form_label": "入会申请",
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "submit_result": {
+      "record_id": "REC-c3df-4520-9293-mx78b3se",
+      "record_in_storage": 1
+    },
+    "success_screenshot": "mobile_android_chrome_apply_success.png",
+    "validation_path": {
+      "error_messages": [
+        "姓名不能为空",
+        "手机号格式不正确（11 位大陆手机号）"
+      ],
+      "error_count": 2
+    },
+    "validation_screenshot": "mobile_android_chrome_apply_validation_failure.png",
+    "pass": true
+  },
+  {
+    "form": "booking",
+    "form_label": "参观预约",
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "submit_result": {
+      "record_id": "REC-e56f-4a7d-bda6-mx78b6g4",
+      "record_in_storage": 1
+    },
+    "success_screenshot": "mobile_android_chrome_booking_success.png",
+    "validation_path": {
+      "error_messages": [
+        "姓名不能为空",
+        "手机号格式不正确（11 位大陆手机号）"
+      ],
+      "error_count": 2
+    },
+    "validation_screenshot": "mobile_android_chrome_booking_validation_failure.png",
+    "pass": true
+  }
+]

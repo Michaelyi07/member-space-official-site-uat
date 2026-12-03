@@ -1,0 +1,7 @@
+=== 环境与版本（实测） ===
+Python 3.13.14
+playwright 1.65.2
+openpyxl 3.1.5
+--- 内核 ---
+chromium: D:\BrowserData\.playwright\chromium-1255\chrome-win64\chrome.exe True
+webkit: D:\BrowserData\.playwright\webkit-2388\Playwright.exe True

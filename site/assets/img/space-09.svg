@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="g9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6b4a2c"/><stop offset="1" stop-color="#a87c4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g9)"/>
+  <circle cx="499" cy="101" r="70" fill="#e0c48a" opacity="0.35"/>
+  <rect x="60" y="230" width="180" height="90" rx="6" fill="#ffffff" opacity="0.18"/>
+  <rect x="260" y="260" width="120" height="60" rx="6" fill="#ffffff" opacity="0.14"/>
+  <rect x="400" y="210" width="150" height="110" rx="6" fill="#ffffff" opacity="0.10"/>
+  <text x="48" y="96" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" fill="#ffffff" opacity="0.92">空间实景二</text>
+  <text x="48" y="128" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff" opacity="0.6">拾光汇 · 会员空间平台（示意插画）</text>
+</svg>

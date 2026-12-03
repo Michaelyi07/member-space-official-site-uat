@@ -1,0 +1,722 @@
+{
+  "desktop::index.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 4,
+        "loaded": 4,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/desktop_index.jpg",
+    "pass": true,
+    "device": "桌面",
+    "device_key": "desktop",
+    "page": "首页",
+    "page_file": "index.html"
+  },
+  "desktop::about.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 1,
+        "loaded": 1,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/desktop_about.jpg",
+    "pass": true,
+    "device": "桌面",
+    "device_key": "desktop",
+    "page": "关于",
+    "page_file": "about.html"
+  },
+  "desktop::spaces.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 6,
+        "loaded": 6,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/desktop_spaces.jpg",
+    "pass": true,
+    "device": "桌面",
+    "device_key": "desktop",
+    "page": "空间介绍",
+    "page_file": "spaces.html"
+  },
+  "desktop::events.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/desktop_events.jpg",
+    "pass": true,
+    "device": "桌面",
+    "device_key": "desktop",
+    "page": "活动日历",
+    "page_file": "events.html"
+  },
+  "desktop::stats.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/desktop_stats.jpg",
+    "pass": true,
+    "device": "桌面",
+    "device_key": "desktop",
+    "page": "产业方向统计",
+    "page_file": "stats.html"
+  },
+  "desktop::booking.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true,
+      "field_focus_state": true,
+      "validation_message_visible": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/desktop_booking.jpg",
+    "pass": true,
+    "device": "桌面",
+    "device_key": "desktop",
+    "page": "参观预约",
+    "page_file": "booking.html"
+  },
+  "desktop::apply.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true,
+      "field_focus_state": true,
+      "validation_message_visible": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/desktop_apply.jpg",
+    "pass": true,
+    "device": "桌面",
+    "device_key": "desktop",
+    "page": "入会申请",
+    "page_file": "apply.html"
+  },
+  "tablet::index.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 4,
+        "loaded": 4,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/tablet_index.jpg",
+    "pass": true,
+    "device": "平板",
+    "device_key": "tablet",
+    "page": "首页",
+    "page_file": "index.html"
+  },
+  "tablet::about.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 1,
+        "loaded": 1,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/tablet_about.jpg",
+    "pass": true,
+    "device": "平板",
+    "device_key": "tablet",
+    "page": "关于",
+    "page_file": "about.html"
+  },
+  "tablet::spaces.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 6,
+        "loaded": 6,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/tablet_spaces.jpg",
+    "pass": true,
+    "device": "平板",
+    "device_key": "tablet",
+    "page": "空间介绍",
+    "page_file": "spaces.html"
+  },
+  "tablet::events.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/tablet_events.jpg",
+    "pass": true,
+    "device": "平板",
+    "device_key": "tablet",
+    "page": "活动日历",
+    "page_file": "events.html"
+  },
+  "tablet::stats.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/tablet_stats.jpg",
+    "pass": true,
+    "device": "平板",
+    "device_key": "tablet",
+    "page": "产业方向统计",
+    "page_file": "stats.html"
+  },
+  "tablet::booking.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true,
+      "field_focus_state": true,
+      "validation_message_visible": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/tablet_booking.jpg",
+    "pass": true,
+    "device": "平板",
+    "device_key": "tablet",
+    "page": "参观预约",
+    "page_file": "booking.html"
+  },
+  "tablet::apply.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true,
+      "field_focus_state": true,
+      "validation_message_visible": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/tablet_apply.jpg",
+    "pass": true,
+    "device": "平板",
+    "device_key": "tablet",
+    "page": "入会申请",
+    "page_file": "apply.html"
+  },
+  "mobile_ios_safari::index.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 4,
+        "loaded": 4,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_ios_safari_index.jpg",
+    "pass": true,
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "page": "首页",
+    "page_file": "index.html"
+  },
+  "mobile_ios_safari::about.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": false,
+      "lazy_images": {
+        "total": 1,
+        "loaded": 1,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [
+      "横向溢出 266px"
+    ],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_ios_safari_about.jpg",
+    "pass": false,
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "page": "关于",
+    "page_file": "about.html"
+  },
+  "mobile_ios_safari::spaces.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 6,
+        "loaded": 6,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_ios_safari_spaces.jpg",
+    "pass": true,
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "page": "空间介绍",
+    "page_file": "spaces.html"
+  },
+  "mobile_ios_safari::events.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_ios_safari_events.jpg",
+    "pass": true,
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "page": "活动日历",
+    "page_file": "events.html"
+  },
+  "mobile_ios_safari::stats.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_ios_safari_stats.jpg",
+    "pass": true,
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "page": "产业方向统计",
+    "page_file": "stats.html"
+  },
+  "mobile_ios_safari::booking.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true,
+      "field_focus_state": true,
+      "validation_message_visible": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_ios_safari_booking.jpg",
+    "pass": true,
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "page": "参观预约",
+    "page_file": "booking.html"
+  },
+  "mobile_ios_safari::apply.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true,
+      "field_focus_state": true,
+      "validation_message_visible": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_ios_safari_apply.jpg",
+    "pass": true,
+    "device": "手机 iOS Safari",
+    "device_key": "mobile_ios_safari",
+    "page": "入会申请",
+    "page_file": "apply.html"
+  },
+  "mobile_android_chrome::index.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 4,
+        "loaded": 4,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_android_chrome_index.jpg",
+    "pass": true,
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "page": "首页",
+    "page_file": "index.html"
+  },
+  "mobile_android_chrome::about.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": false,
+      "lazy_images": {
+        "total": 1,
+        "loaded": 1,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [
+      "横向溢出 263px"
+    ],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_android_chrome_about.jpg",
+    "pass": false,
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "page": "关于",
+    "page_file": "about.html"
+  },
+  "mobile_android_chrome::spaces.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 6,
+        "loaded": 6,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_android_chrome_spaces.jpg",
+    "pass": true,
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "page": "空间介绍",
+    "page_file": "spaces.html"
+  },
+  "mobile_android_chrome::events.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_android_chrome_events.jpg",
+    "pass": true,
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "page": "活动日历",
+    "page_file": "events.html"
+  },
+  "mobile_android_chrome::stats.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_android_chrome_stats.jpg",
+    "pass": true,
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "page": "产业方向统计",
+    "page_file": "stats.html"
+  },
+  "mobile_android_chrome::booking.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true,
+      "field_focus_state": true,
+      "validation_message_visible": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_android_chrome_booking.jpg",
+    "pass": true,
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "page": "参观预约",
+    "page_file": "booking.html"
+  },
+  "mobile_android_chrome::apply.html": {
+    "checks": {
+      "http_200": true,
+      "nav_count_7": true,
+      "nav_visible": true,
+      "h1_visible": true,
+      "footer_visible": true,
+      "no_horizontal_overflow": true,
+      "lazy_images": {
+        "total": 0,
+        "loaded": 0,
+        "all_loaded": true
+      },
+      "nav_click_navigates": true,
+      "field_focus_state": true,
+      "validation_message_visible": true
+    },
+    "issues": [],
+    "console_errors": [],
+    "http_status": 200,
+    "screenshot": "evidence/matrix/mobile_android_chrome_apply.jpg",
+    "pass": true,
+    "device": "手机 安卓 Chrome",
+    "device_key": "mobile_android_chrome",
+    "page": "入会申请",
+    "page_file": "apply.html"
+  }
+}

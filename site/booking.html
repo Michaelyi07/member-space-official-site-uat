@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>参观预约 - 拾光汇 · 会员空间平台</title>
+<meta name="description" content="参观预约">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="brand">拾光汇 · 会员空间平台</div>
+    <nav class="main-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于</a>
+        <a href="spaces.html">空间介绍</a>
+        <a href="events.html">活动日历</a>
+        <a href="stats.html">产业方向统计</a>
+        <a href="booking.html">参观预约</a>
+        <a href="apply.html">入会申请</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-title"><div class="container"><h1>参观预约</h1></div></section>
+
+  <section class="block">
+    <div class="container">
+      <h2>参观预约</h2>
+      <p class="lead">留下信息，我们的顾问将安排一次 40 分钟的实地参观。</p>
+      <form id="booking-form" class="form-wrap" novalidate>
+        <div class="form-field">
+          <label for="bk-name">姓名</label>
+          <input id="bk-name" name="name" type="text" placeholder="您的姓名">
+          <div class="field-error"></div>
+        </div>
+        <div class="form-field">
+          <label for="bk-phone">手机号</label>
+          <input id="bk-phone" name="phone" type="tel" placeholder="11 位手机号">
+          <div class="field-error"></div>
+        </div>
+        <div class="form-field">
+          <label for="bk-company">企业名称</label>
+          <input id="bk-company" name="company" type="text" placeholder="您的企业名称">
+          <div class="field-error"></div>
+        </div>
+        <div class="form-field">
+          <label for="bk-date">参观日期</label>
+          <input id="bk-date" name="date" type="date">
+          <div class="field-error"></div>
+        </div>
+        <div class="form-field">
+          <label for="bk-note">留言</label>
+          <textarea id="bk-note" name="note" rows="3" placeholder="想了解哪类空间？（选填）"></textarea>
+          <div class="field-error"></div>
+        </div>
+        <button class="form-submit" type="submit">提交预约</button>
+      </form>
+      <div id="booking-form-success" class="form-success">
+        <h3>预约提交成功</h3>
+        <p>预约记录号：<span class="record-id" id="booking-form-record-id"></span></p>
+        <p>我们将在 1 个工作日内与您联系确认参观时间。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">拾光汇 · 会员空间平台（虚构演示站点，仅用于跨设备与慢网检查交付）</div>
+</footer>
+<script src="assets/js/mock-api.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>入会申请 - 拾光汇 · 会员空间平台</title>
+<meta name="description" content="入会申请">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div class="brand">拾光汇 · 会员空间平台</div>
+    <nav class="main-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于</a>
+        <a href="spaces.html">空间介绍</a>
+        <a href="events.html">活动日历</a>
+        <a href="stats.html">产业方向统计</a>
+        <a href="booking.html">参观预约</a>
+        <a href="apply.html">入会申请</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-title"><div class="container"><h1>入会申请</h1></div></section>
+
+  <section class="block">
+    <div class="container">
+      <h2>入会申请</h2>
+      <p class="lead">填写以下信息，审核通过后即可成为会员企业。</p>
+      <form id="apply-form" class="form-wrap" novalidate>
+        <div class="form-field">
+          <label for="ap-name">姓名</label>
+          <input id="ap-name" name="name" type="text" placeholder="您的姓名">
+          <div class="field-error"></div>
+        </div>
+        <div class="form-field">
+          <label for="ap-phone">手机号</label>
+          <input id="ap-phone" name="phone" type="tel" placeholder="11 位手机号">
+          <div class="field-error"></div>
+        </div>
+        <div class="form-field">
+          <label for="ap-company">企业名称</label>
+          <input id="ap-company" name="company" type="text" placeholder="您的企业名称">
+          <div class="field-error"></div>
+        </div>
+        <div class="form-field">
+          <label for="ap-industry">产业方向</label>
+          <select id="ap-industry" name="industry">
+            <option value="">请选择产业方向</option>
+            <option>智能制造</option>
+            <option>新消费</option>
+            <option>跨境贸易</option>
+            <option>数字新能源</option>
+            <option>文化内容</option>
+            <option>其他</option>
+          </select>
+          <div class="field-error"></div>
+        </div>
+        <div class="form-field">
+          <label for="ap-intro">企业简介</label>
+          <textarea id="ap-intro" name="intro" rows="4" placeholder="简单介绍您的企业（选填）"></textarea>
+          <div class="field-error"></div>
+        </div>
+        <button class="form-submit" type="submit">提交申请</button>
+      </form>
+      <div id="apply-form-success" class="form-success">
+        <h3>申请提交成功</h3>
+        <p>申请记录号：<span class="record-id" id="apply-form-record-id"></span></p>
+        <p>审核结果将在 3 个工作日内通过短信通知。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">拾光汇 · 会员空间平台（虚构演示站点，仅用于跨设备与慢网检查交付）</div>
+</footer>
+<script src="assets/js/mock-api.js"></script>
+<script src="assets/js/forms.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

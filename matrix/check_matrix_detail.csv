@@ -1,0 +1,29 @@
+﻿设备,页面,结果,HTTP状态,导航7项齐全,无横向溢出,懒加载图片全部加载,导航点击跳转,校验消息可见(表单页),问题,截图
+桌面,首页,通过,200,True,True,True,True,-,-,evidence/matrix/desktop_index.jpg
+平板,首页,通过,200,True,True,True,True,-,-,evidence/matrix/tablet_index.jpg
+手机 iOS Safari,首页,通过,200,True,True,True,True,-,-,evidence/matrix/mobile_ios_safari_index.jpg
+手机 安卓 Chrome,首页,通过,200,True,True,True,True,-,-,evidence/matrix/mobile_android_chrome_index.jpg
+桌面,关于,通过,200,True,True,True,True,-,-,evidence/matrix/desktop_about.jpg
+平板,关于,通过,200,True,True,True,True,-,-,evidence/matrix/tablet_about.jpg
+手机 iOS Safari,关于,发现问题,200,True,False,True,True,-,横向溢出 266px,evidence/matrix/mobile_ios_safari_about.jpg
+手机 安卓 Chrome,关于,发现问题,200,True,False,True,True,-,横向溢出 263px,evidence/matrix/mobile_android_chrome_about.jpg
+桌面,空间介绍,通过,200,True,True,True,True,-,-,evidence/matrix/desktop_spaces.jpg
+平板,空间介绍,通过,200,True,True,True,True,-,-,evidence/matrix/tablet_spaces.jpg
+手机 iOS Safari,空间介绍,通过,200,True,True,True,True,-,-,evidence/matrix/mobile_ios_safari_spaces.jpg
+手机 安卓 Chrome,空间介绍,通过,200,True,True,True,True,-,-,evidence/matrix/mobile_android_chrome_spaces.jpg
+桌面,活动日历,通过,200,True,True,True,True,-,-,evidence/matrix/desktop_events.jpg
+平板,活动日历,通过,200,True,True,True,True,-,-,evidence/matrix/tablet_events.jpg
+手机 iOS Safari,活动日历,通过,200,True,True,True,True,-,-,evidence/matrix/mobile_ios_safari_events.jpg
+手机 安卓 Chrome,活动日历,通过,200,True,True,True,True,-,-,evidence/matrix/mobile_android_chrome_events.jpg
+桌面,产业方向统计,通过,200,True,True,True,True,-,-,evidence/matrix/desktop_stats.jpg
+平板,产业方向统计,通过,200,True,True,True,True,-,-,evidence/matrix/tablet_stats.jpg
+手机 iOS Safari,产业方向统计,通过,200,True,True,True,True,-,-,evidence/matrix/mobile_ios_safari_stats.jpg
+手机 安卓 Chrome,产业方向统计,通过,200,True,True,True,True,-,-,evidence/matrix/mobile_android_chrome_stats.jpg
+桌面,参观预约,通过,200,True,True,True,True,True,-,evidence/matrix/desktop_booking.jpg
+平板,参观预约,通过,200,True,True,True,True,True,-,evidence/matrix/tablet_booking.jpg
+手机 iOS Safari,参观预约,通过,200,True,True,True,True,True,-,evidence/matrix/mobile_ios_safari_booking.jpg
+手机 安卓 Chrome,参观预约,通过,200,True,True,True,True,True,-,evidence/matrix/mobile_android_chrome_booking.jpg
+桌面,入会申请,通过,200,True,True,True,True,True,-,evidence/matrix/desktop_apply.jpg
+平板,入会申请,通过,200,True,True,True,True,True,-,evidence/matrix/tablet_apply.jpg
+手机 iOS Safari,入会申请,通过,200,True,True,True,True,True,-,evidence/matrix/mobile_ios_safari_apply.jpg
+手机 安卓 Chrome,入会申请,通过,200,True,True,True,True,True,-,evidence/matrix/mobile_android_chrome_apply.jpg
