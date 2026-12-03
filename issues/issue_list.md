@@ -33,9 +33,17 @@
 
 ## 懒加载专项结论
 
-7 个页面 × 4 设备类的懒加载检查全部通过：每页所有 `img.lazy` 滚动到底后均真实完成加载
-（`naturalWidth > 0`）。发现的问题均为布局溢出，与懒加载机制无关；懒加载相关问题为 0 条。
-若需按滚动位置复核，`evidence/matrix/matrix_raw.json` 每格含 `lazy_images` 计数与截图。
+- 常规网络：7 个页面 × 4 设备类的懒加载检查全部通过：每页所有 `img.lazy` 滚动到底后均真实
+  完成加载（`naturalWidth > 0`）。发现的问题均为布局溢出，与懒加载机制无关；懒加载相关问题
+  为 0 条。逐格复核见 `evidence/matrix/matrix_raw.json` 的 `lazy_images` 字段与截图。
+- 慢速 3G：7 页 × 2 引擎在节流下逐图轮询等待，全部真实加载完成（`evidence/slow3g/
+  slow3g_lazy_forms.json` 的 `lazy` 块）。滚动位置为页面底部
+  （`window.scrollTo(0, document.body.scrollHeight)`）。
+
+## 慢网表单提交结论
+
+慢速 3G 节流下，参观预约与入会申请表单在两引擎（Chromium / WebKit）各成功提交一次，
+共 4 条记录，含记录号与提交耗时（`evidence/slow3g/slow3g_lazy_forms.json` 的 `forms` 块）。
 
 ## 检查准备期间发现并已修正的问题（非交付问题，留档说明）
 
